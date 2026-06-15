@@ -1,0 +1,85 @@
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .app {
+    grid-template-columns: 180px 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .app {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 16px;
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+  }
+
+  .category-tabs {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .category-btn {
+    flex: 1 1 140px;
+  }
+
+  .comic-display {
+    padding: 20px;
+  }
+
+  .comic-display h1 {
+    font-size: 1.8rem;
+  }
+
+  .comic-frame {
+    max-width: 100%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .app {
+    padding: 12px;
+  }
+
+  .sidebar {
+    padding: 16px;
+  }
+
+  .category-btn {
+    flex: 1 1 100%;
+    font-size: 0.95rem;
+  }
+
+  .comic-display {
+    padding: 16px;
+  }
+
+  .comic-display h1 {
+    font-size: 1.4rem;
+  }
+
+  .daily-label {
+    font-size: 0.9rem;
+  }
+
+  .comic-description {
+    font-size: 0.95rem;
+  }
+}

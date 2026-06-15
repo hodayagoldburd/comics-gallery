@@ -1,0 +1,38 @@
+.comic-display {
+  min-height: calc(100vh - 64px);
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.daily-label {
+  color: var(--pink-600);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.comic-display h1 {
+  color: var(--green-800);
+  margin-bottom: 24px;
+}
+
+.comic-frame {
+  max-width: 760px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.comic-frame img {
+  width: 100%;
+}
+
+.comic-description {
+  max-width: 640px;
+  margin: 24px auto 0;
+  color: var(--text-secondary);
+}

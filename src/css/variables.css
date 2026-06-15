@@ -1,0 +1,85 @@
+:root {
+  /* ===== Green Palette ===== */
+
+  --green-50: #f4f8f5;
+  --green-100: #e6efe8;
+  --green-200: #cfdfd3;
+  --green-300: #b3cbb9;
+  --green-400: #94b39c;
+  --green-500: #769b80;
+  --green-600: #5f8468;
+  --green-700: #4d6b55;
+  --green-800: #3c5342;
+
+  /* ===== Pink Palette ===== */
+
+  --pink-50: #fff8fa;
+  --pink-100: #fceef3;
+  --pink-200: #f8dbe6;
+  --pink-300: #f2c4d6;
+  --pink-400: #e8a8c1;
+  --pink-500: #da88aa;
+  --pink-600: #c66f92;
+  --pink-700: #a45777;
+  --pink-800: #83465f;
+
+  /* ===== Neutrals ===== */
+
+  --white: #ffffff;
+
+  --cream-50: #fffdfb;
+  --cream-100: #faf7f2;
+
+  --gray-100: #f3f3f3;
+  --gray-200: #e3e3e3;
+  --gray-300: #d1d1d1;
+  --gray-500: #808080;
+  --gray-700: #4d4d4d;
+  --gray-900: #252525;
+
+  /* ===== Theme Colors ===== */
+
+  --bg-color: var(--cream-100);
+  --surface-color: var(--white);
+
+  --text-primary: var(--gray-900);
+  --text-secondary: var(--gray-500);
+
+  --primary-color: var(--green-600);
+  --primary-hover: var(--green-700);
+
+  --secondary-color: var(--pink-500);
+  --secondary-hover: var(--pink-600);
+
+  --border-color: var(--green-200);
+
+  /* ===== Shadows ===== */
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12);
+
+  /* ===== Border Radius ===== */
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  /* ===== Transitions ===== */
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+  --transition-slow: 0.4s ease;
+
+  /* ===== Layout ===== */
+
+  --container-width: 1400px;
+  --content-width: 1200px;
+
+  /* ===== Z-Index ===== */
+
+  --z-dropdown: 100;
+  --z-modal: 1000;
+  --z-toast: 2000;
+}

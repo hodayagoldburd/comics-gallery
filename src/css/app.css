@@ -1,0 +1,8 @@
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 32px;
+  padding: 32px;
+  background: var(--green-50);
+}
